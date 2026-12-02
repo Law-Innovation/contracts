@@ -2,7 +2,7 @@
 slug: tos
 locale: de
 title: Nutzungsbedingungen
-version: 2026-07
+version: 2026-12
 ---
 
 # Nutzungsbedingungen
@@ -49,7 +49,7 @@ Consenter umfasst das Consenter Cookie Banner, das Kunden über den Consenter Ma
 
 **2.6.** Consenter ist berechtigt, alle während der Vertragslaufzeit gespeicherten Daten nach Beendigung des Vertrags unwiderruflich zu löschen. Auf Wunsch des Kunden kann ein Datenexport gemäß den Vorgaben von Consenter durchgeführt werden. In diesem Fall ist der Kunde dafür verantwortlich, seine Daten rechtzeitig auf seinem lokalen System zu speichern. Soweit es sich dabei um personenbezogene Daten handelt, haben die Bestimmungen der Auftragsverarbeitungsvertrags (DPA) Vorrang.
 
-**2.7.** Bei Beendigung des Vertrags ist der Kunde verpflichtet, alle Kopien der bereitgestellten Software und des Codes von Consenter unaufgefordert zu löschen. Wird der Code nicht oder nicht vollständig unmittelbar nach Vertragsende aus den Domains des Kunden entfernt, ist Consenter berechtigt, die mit dem Kunden vereinbarte Gebühr für die Vertragslaufzeit und bis zur vollständigen Entfernung des Codes aus den Domains des Kunden zu verlangen. Die Entfernung des Codes gilt unter anderem dann als unvollständig, wenn weiterhin Daten von den Domains des Kunden an die Server von Consenter übertragen werden.
+**2.7.** Bei Beendigung des Vertrags ist der Kunde verpflichtet, alle Kopien der bereitgestellten Software und des Codes von Consenter unaufgefordert zu löschen. Wird der Code nicht oder nicht vollständig unmittelbar nach Vertragsende aus den Domains des Kunden entfernt, ist Consenter berechtigt, die mit dem Kunden vereinbarte Gebühr für die Vertragslaufzeit und bis zur vollständigen Entfernung des Codes aus den Domains des Kunden zu verlangen. Die Entfernung des Codes gilt unter anderem dann als unvollständig, wenn weiterhin Daten von den Domains des Kunden an die Server von Consenter übertragen werden. Für die Berechnung dieser Vergütung ist die vereinbarte Grundgebühr ohne Berücksichtigung etwaiger Rabatte oder Coupons gemäß Ziff. 3.9 maßgeblich. Etwaige nutzungsabhängige Gebühren fallen zusätzlich an.
 
 **2.8.** Falls Consenter eine kostenlose Testversion anbietet, kann der Kunde diese während des Testzeitraums in vollem Umfang und kostenlos nutzen. Wird eine kostenlose Testversion angeboten, wird diese nur einmal pro Kunde gewährt. Wechselt der Kunde zu einem voll bezahlten Tarif, gelten die oben genannten Bestimmungen.
 
@@ -61,25 +61,49 @@ Wird eine Testphase mit automatischer Verlängerung angeboten und entscheidet si
 
 ## 3\. Preise und Zahlung
 
-**3.1.** Die Preise für die vom Kunden in Anspruch genommenen Dienste ergeben sich aus der abgeschlossenen Online-Registrierung oder dem unterzeichneten Vertragsangebot. Sofern nicht anders angegeben, handelt es sich um jährliche/monatliche Nettopreise in Euro zuzüglich der jeweils geltenden gesetzlichen Umsatzsteuer.
+**3.1.** Die Preise für die vom Kunden in Anspruch genommenen Dienste ergeben sich aus der abgeschlossenen Online-Registrierung oder dem unterzeichneten Vertragsangebot, einschließlich der hierbei einbezogenen Preisliste der Consenter-Plattform. Sofern nicht anders angegeben, handelt es sich um jährliche/monatliche Nettopreise in Euro zuzüglich der jeweils geltenden gesetzlichen Umsatzsteuer.
 
-**3.2.** Die Berechnung der vom Kunden zu zahlenden Grundgebühr ergibt sich aus der abgeschlossenen Online-Registrierung oder dem Vertragsangebot. Grundlage für die Berechnung der Grundgebühr ist:
+**3.2.** Die vom Kunden zu entrichtende Vergütung setzt sich aus einer Grundgebühr und gegebenenfalls zusätzlichen nutzungsabhängigen Gebühren zusammen.
 
-- die Anzahl und Komplexität der vom Kunden im Consenter Manager ausgewählten Datenverarbeitungszwecke, für die er die Einwilligung seiner Website-Besucher einholt;  
-- die Anzahl der Website-Sitzungen pro Monat (einschließlich von Menschen und nicht-menschlichen (BOT) verursachter Sitzungen) für Kundendomains, wie in der Preisliste der Consenter-Plattform beschrieben;  
-- die Anzahl der Domains und die im ausgewählten Abonnement enthaltenen Funktionen.
+Grundlage für die Berechnung der Grundgebühr sind:
 
-**3.3.** Consenter behält sich das Recht vor, den Kunden in das entsprechende größere Preispaket zu versetzen, wenn die vom Kunden zu Vertragsbeginn gewählten Datenverarbeitungszwecke, Sitzungen oder Domains geändert oder überschritten werden. Die sich im Vergleich zum ursprünglichen Vertragsangebot ergebende Preisdifferenz kann von Consenter für die verbleibende Vertragslaufzeit in Rechnung gestellt werden.
+a) die Anzahl und Komplexität der vom Kunden im Consenter Manager ausgewählten Datenverarbeitungszwecke, für die er die Einwilligung seiner Website-Besucher einholt;
+
+b) die Anzahl der im ausgewählten Preispaket pro Monat enthaltenen Website-Sessions (einschließlich der durch Menschen und nicht-menschliche Quellen, insbesondere Bots, erzeugten Sessions);
+
+c) die Anzahl der Domains und die im ausgewählten Preispaket enthaltenen Funktionen.
+
+Überschreitet der Kunde die im ausgewählten Preispaket enthaltene Anzahl monatlicher Website-Sessions, erhebt Consenter zusätzliche nutzungsabhängige Gebühren zur pauschalierten Deckung der mit der Speicherung und Verwaltung von Einwilligungsnachweisen (Consent Records) sowie der hierfür erforderlichen Serverinfrastruktur verbundenen Kosten.
+
+Die Höhe dieser Gebühren richtet sich nach der Anzahl der über das enthaltene Volumen hinausgehenden Website-Sessions und den hierfür in der vereinbarten Preisliste ausgewiesenen Vergütungssätzen.
+
+**3.3.** Consenter behält sich das Recht vor, den Kunden in das entsprechende größere Preispaket zu überführen, wenn die dem vereinbarten Preispaket zugrunde liegenden Datenverarbeitungszwecke, Funktionen oder die Anzahl der Domains geändert oder überschritten werden.
+
+Die Überschreitung der im Preispaket enthaltenen Anzahl monatlicher Website-Sessions führt für sich genommen nicht zu einem Wechsel des Preispakets, sofern nicht eine in der vereinbarten Preisliste ausdrücklich ausgewiesene Höchstgrenze für das jeweilige Preispaket überschritten wird.
+
+Consenter informiert den Kunden vorab über den Wechsel des Preispakets und die damit verbundenen Preise. Die sich gegenüber dem ursprünglichen Vertragsangebot ergebende Preisdifferenz kann Consenter für die verbleibende Vertragslaufzeit ab dem Zeitpunkt des wirksamen Wechsels in Rechnung stellen.
+
+Erfolgt der Wechsel allein aufgrund einer Überschreitung der Höchstgrenze, ist der Kunde berechtigt, den betroffenen Vertrag mit Wirkung zum vorgesehenen Wechselzeitpunkt zu kündigen.
 
 **3.4.** Bei Abonnements gemäß 2.3. und 2.4. behält sich Consenter das Recht vor, die Grundgebühr jederzeit unter Einhaltung einer 30-tägigen Kündigungsfrist zu erhöhen, die dem Kunden per E-Mail oder über ein anderes vereinbartes Kontaktformular bzw. einen anderen vereinbarten Kanal mitgeteilt wird.
 
 **3.5.** Ein Wechsel zu einem von Consenter angebotenen Paket mit einer höheren Monats- bzw. Jahresgebühr ist jederzeit möglich. Der gewünschte Wechsel muss formlos mitgeteilt werden und bedarf der Bestätigung durch Consenter, um wirksam zu werden. Der Wechsel des Pakets ist verbindlich. Mit dem Wechsel des Pakets beginnt keine neue reguläre Vertragslaufzeit. Die sich im Vergleich zum ursprünglichen Paket ergebende Preisdifferenz kann von Consenter für die verbleibende Vertragslaufzeit in Rechnung gestellt werden.
 
-**3.6.** Sofern nichts anderes vereinbart ist, erfolgt die Rechnungsstellung für die gesamte Vertragslaufzeit im Voraus. Rechnungen für erbrachte Leistungen werden nach vollständiger Erbringung der Leistung versandt. Consenter ist berechtigt, die Rechnung in Form einer E-Mail zu versenden.
+**3.6.** Sofern nichts anderes vereinbart ist, erfolgt die Rechnungsstellung für die gesamte Vertragslaufzeit im Voraus. Rechnungen für erbrachte Leistungen werden nach vollständiger Erbringung der Leistung versandt. Abweichend hiervon werden nutzungsabhängige Gebühren gemäß Ziff. 3.2 monatlich nachträglich berechnet und in Rechnung gestellt. Consenter ist berechtigt, die Rechnung in Form einer E-Mail zu versenden.
 
 **3.7.** Die Zahlung ist 30 Tage nach Rechnungsdatum fällig. Der Rechnungsbetrag muss daher innerhalb von 30 Tagen nach Rechnungsdatum auf dem Konto von Consenter gutgeschrieben sein. Verzugsgebühren werden in Höhe von 3 % berechnet. Das Recht, einen höheren Verzugsschaden geltend zu machen, bleibt vorbehalten.
 
 **3.8.** Der Kunde darf nur mit Gegenansprüchen aufrechnen, die nicht bestritten oder die gerichtlich anerkannt wurden.
+
+**3.9.** Consenter kann Kunden im Rahmen von Rabattaktionen, insbesondere durch die Ausgabe von Coupons, vorübergehende Preisnachlässe von bis zu 100 % gewähren.
+
+Soweit nicht ausdrücklich etwas anderes vereinbart ist, beziehen sich die Preisnachlässe ausschließlich auf die Grundgebühr. Etwaige nutzungsabhängige Gebühren gemäß Ziff. 3.2 bleiben auch bei einem Rabatt von 100 % auf die Grundgebühr in voller Höhe geschuldet.
+
+Sofern keine bestimmte Dauer des Preisnachlasses vereinbart wurde, ist Consenter berechtigt, den Preisnachlass jederzeit unter Einhaltung einer Ankündigungsfrist von mindestens 30 Tagen per E-Mail mit Wirkung zum Beginn des auf den Ablauf der Ankündigungsfrist folgenden Abrechnungszeitraums zu beenden.
+
+Nach Ablauf oder Beendigung des Preisnachlasses gilt die mit dem Kunden vereinbarte reguläre Grundgebühr. Der Kunde ist berechtigt, den betroffenen Vertrag bis zum Zeitpunkt der Beendigung des Preisnachlasses mit Wirkung zu diesem Zeitpunkt zu kündigen. Eine rückwirkende Erhebung der rabattierten Grundgebühr findet nicht statt.
+
+Die übrigen vertraglichen Bestimmungen, insbesondere die ordentlichen Kündigungsrechte beider Vertragsparteien, bleiben unberührt.
 
 ## 4\. Gewährleistungen und Verpflichtungen
 
