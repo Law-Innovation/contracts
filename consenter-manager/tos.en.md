@@ -2,7 +2,7 @@
 slug: tos
 locale: en
 title: Terms of Use
-version: 2026-07
+version: 2026-12
 ---
 
 # Terms of Use

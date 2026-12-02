@@ -2,7 +2,7 @@
 slug: tos
 locale: de
 title: Nutzungsbedingungen
-version: 2026-07
+version: 2026-12
 ---
 
 # Nutzungsbedingungen
